@@ -8,13 +8,15 @@
 
 常见技术归属包括开发语言与运行时、库与框架、系统原生 API、应用架构、数据与协议、构建部署、外部服务与设备。跨层问题分别写清现象、成因和修复所在层。
 
-按阅读场景选择版型。相同维度的简短选型用表格横向对照，条件和依据较多时用分组列表。线性操作用编号步骤，判断分支和恢复过程用流程图。选型后用短段落交代取舍。主问题和实施问题独立评级，并据此确定需要说明的正常路径、失败分支和恢复结果。
+按阅读场景选择版型。相同维度的简短选型用表格横向对照，条件和依据较多时用分组列表。线性操作用编号步骤，判断分支和恢复过程用流程图。选型后用短段落交代取舍。主问题和实施问题需要分级时分别评级，并据此确定需要说明的正常路径、失败分支和恢复结果。
 
 ## 文件组织
 
 - [技能入口](skills/technical-design-doc/SKILL.md)负责识别任务、调度参考和核对交付。
 - [版式模板](skills/technical-design-doc/references/layout.md)用于起草和重排完整文档。
 - [技术场景与示例](skills/technical-design-doc/references/scenarios.md)用于技术分类、选型和流程图参考。
+- [接口与协议设计](skills/technical-design-doc/references/interface-protocol.md)用于按需展开接口契约、交互时序和版本兼容。
+- [迁移、切换与回滚](skills/technical-design-doc/references/migration-rollout.md)用于按需展开迁移顺序、放行条件和恢复路径。
 
 ## 本地安装
 
